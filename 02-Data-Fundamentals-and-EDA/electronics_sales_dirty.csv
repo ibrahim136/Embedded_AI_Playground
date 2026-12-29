@@ -1,0 +1,76 @@
+order_id,day,category,product,unit_price_egp,quantity,customer_rating
+1001,1,Accessories,USB Cable,135,6,4
+1002,1,Computer,Mouse,428,6,3
+1003,1,Audio,Earphones,350,4,1
+1004,1,Accessories,USB Cable,142,2,4
+1005,1,Computer,Keyboard,850,2,5
+1006,1,Audio,Microphone,931,4,4
+1007,2,Accessories,USB Cable,142,6,4
+1008,2,Computer,USB Hub,,2,5
+1009,2,Audio,Bluetooth Speaker,1620,1,4
+1010,2,Accessories,Screen Protector,110,5,3
+1005,1,Computer,Keyboard,850,2,5
+1011,2,Computer,Keyboard,892,4,4
+1012,2,Audio,Microphone,882,5,4
+1013,3,accessories,Screen Protector,110,2,5
+1014,3,Computer,Keyboard,-350,2,5
+1015,3,Audio,Earphones,332,1,4
+1016,3,Accessories,Charger,504,3,3
+1017,3,Computer,USB Hub,589,6,4
+1018,3,Audio,Earphones,350,6,3
+1019,4,Accessories,Phone Case,209,4,4
+1020,4,Computer,Mouse,472,3,5
+1021,4,Audio,Earphones,332,1,5
+1022,4,Accessories,Charger,480,1,3
+1023,4,Computer,USB Hub,589,6,4
+1024,4,Audio,Microphone,931,3,3
+1025,5,Accessories,Screen Protector,116,,4
+1026,5,Computer,Webcam,1250,2,5
+1027,5,Audio,Headphones,1250,4,2
+1028,5,Accessories,USB Cable,135,2,4
+1029,5, computer ,Webcam,1250,1,4
+1030,5,Audio,Microphone,980,3,5
+1031,6,Accessories,USB Cable,158,6,3
+1032,6,Computer,USB Hub,651,0,3
+1033,6,Audio,Microphone,931,4,1
+1034,6,Accessories,Screen Protector,110,2,4
+1035,6,Computer,Keyboard,892,3,5
+1036,6,Audio,Headphones,1188,3,5
+1037,7,Accessories,USB Cable,150,3,4
+1022,4,Accessories,Charger,480,1,3
+1038,7,Computer,Keyboard,850,3,3
+1039,7,Audio,Headphones,1250,1,2
+1040,7,Accessories,Charger,432,5,
+1041,7,Computer,Mouse,472,4,5
+1042,7,Audio,Headphones,1250,5,5
+1043,8,Accessories,Charger,456,5,5
+1044,8,Computer,Mouse,472,3,4
+1045,8,AUDIO,Bluetooth Speaker,1800,5,4
+1046,8,Accessories,Phone Case,209,1,4
+1047,8,Computer,Mouse,450,2,1
+1048,8,Audio,Earphones,332,1,5
+1049,9,Accessories,Screen Protector,99,5,3
+1050,9,Computer,Webcam,1188,5,3
+1051,9,Audio,Microphone,931,4,5
+1052,9,Accessories,Phone Case,198,1,4
+1053,9,Computer,USB Hub,620,4,4
+1054,9,Audio,Earphones,368,6,5
+1055,10,Accessories,USB Cable,135,4,5
+1056,10,Computer,Keyboard,808,2,6
+1057,10,Audio,Microphone,931,4,3
+1058,10,Accessories,Charger,456,1,4
+1059,10,Computer,Keyboard,765,6,5
+1060,10,Audio,Earphones,315,2,3
+1061,11,Accessories,Charger,480,2,5
+1062,11,Computer,Keyboard,808,4,1
+1063,11,Audio,Microphone,980,4,4
+1064,11,Accessories,Charger,456,2,4
+1065,11,Computer,Keyboard,850,6,4
+1066,11,Audio,Bluetooth Speaker,1620,1,4
+1067,12,Accessories,Phone Case,198,5,2
+1068,12,Computer,Mouse,405,5,2
+1069,12,Audio,Headphones,1250,1,5
+1070,12,Accessories,Phone Case,220,5,2
+1071,12,Computer,Keyboard,850,6,4
+1072,12,Audio,Bluetooth Speaker,1800,2,5
+1069,12,Audio,Headphones,1250,1,5
